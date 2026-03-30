@@ -1,0 +1,29 @@
+
+body {
+  margin: 0;
+  padding: 0;
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  gap: 200px;
+  height: 60px;
+  background-color: #083e3e;
+}
+.logo {
+  font-size: 25px;
+  color: rgb(82, 207, 140);
+  margin-top: 5px;
+}
+.element {
+  color: rgb(59, 44, 98);
+  text-decoration: none;
+  margin-top: 10px;
+}
+.search {
+  margin-top: 10px;
+}
+button {
+  color: rgb(186, 164, 164);
+  background-color: #f08804;
+}

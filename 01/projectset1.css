@@ -1,0 +1,12 @@
+#box{
+  background-color: rgb(184, 50, 50);
+}
+.heading{
+    color: rgb(62, 226, 62);
+    font-family:Verdana, Geneva, Tahoma, sans-serif, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+#button1{
+    background-color: rgb(104, 29, 208);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

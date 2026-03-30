@@ -1,0 +1,42 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.projectset6 {
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+    background-color: #0b0b0b;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.projectset6 li a {
+    text-decoration: none;
+    color: rgb(14, 175, 211);
+    font-size: 18px;
+}
+
+.outer {
+    height: 300px;
+    width: 500px;
+    background-color: rgb(37, 37, 184);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto; 
+}
+
+.inner {
+    width: 150px;
+    height: 100px;
+    background-color: teal;
+    color: rgb(143, 238, 35);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
